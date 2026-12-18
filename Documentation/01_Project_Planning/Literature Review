@@ -1,0 +1,110 @@
+# Literature Review
+## Superstore Sales Analysis
+
+### 1. Introduction
+
+Business Intelligence and data analytics have become important tools for retail businesses seeking to understand sales performance, customer behavior, and operational efficiency.
+
+Retail organizations generate large amounts of transactional data. Analyzing this data through appropriate data preparation, modeling, and visualization techniques helps transform raw information into meaningful insights.
+
+This literature review examines previous research and technical resources related to Business Intelligence, retail analytics, data visualization, and Power BI.
+
+### 2. Previous Studies and Related Work
+
+#### 2.1 Business Intelligence and Analytics: From Big Data to Big Impact (2012)
+
+**Authors:** H. Chen, R. H. L. Chiang, and V. C. Storey.
+
+This research discusses the development of Business Intelligence and Analytics and their role in transforming organizational data into valuable information.
+
+The study provides a foundation for understanding how analytical technologies support organizational decision-making.
+
+**Relevance to Our Project:**
+
+It supports the main concept of the Superstore Sales Analysis project: transforming retail transaction data into meaningful business information.
+
+#### 2.2 Designing an Analytics Dashboard for Knowledge Extraction in the Retail Industry (2024)
+
+**Authors:** Muhammad Aldyan Ruansyah and colleagues.
+
+This study explores the development of retail analytics dashboards using descriptive and predictive analytics. It discusses customer segmentation, sales performance, and data visualization as tools for extracting useful business knowledge.
+
+The research highlights the importance of interactive dashboards in presenting complex retail information in an understandable format.
+
+**Relevance to Our Project:**
+
+It is closely related to our project because both focus on analyzing retail performance and presenting results through interactive dashboards.
+
+#### 2.3 From Data to Decisions: Optimizing Supply Chain Management with Machine Learning-Infused Dashboards (2024)
+
+**Publication:** Procedia Computer Science, Volume 237, Pages 955–964.
+
+This research presents a case study demonstrating how analytical methods and interactive dashboards can support decision-making in retail and supply chain management.
+
+It discusses techniques such as customer analysis, market basket analysis, and demand forecasting.
+
+**Relevance to Our Project:**
+
+It demonstrates the value of combining business data analysis with interactive dashboards to improve the understanding of sales and operational performance.
+
+#### 2.4 Applying Power BI for Improved Retail Business Analytics and Decision-Making (2025)
+
+**Author:** Huu Dang Quoc.
+
+This study examines the use of Microsoft Power BI in retail business analytics, including sales analysis, customer insights, inventory optimization, and supply chain performance.
+
+It highlights how data visualization and analytical capabilities can help convert raw business data into useful information for decision-makers.
+
+**Relevance to Our Project:**
+
+It provides a direct technical and conceptual reference for using Power BI to analyze retail sales and present business performance through visual reports.
+
+### 3. Technical References
+
+#### 3.1 Microsoft Power BI Documentation
+
+Microsoft Learn provides official documentation covering data transformation, data modeling, relationships, and calculations in Power BI.
+
+These resources explain how Power Query can be used to prepare data and how data models and DAX calculations support analytical reporting.
+
+**Relevance to Our Project:**
+
+These concepts were applied during the development of our Power BI solution through Power Query transformations, data modeling, and DAX measures.
+
+### 4. Comparison with the Proposed Project
+
+The reviewed studies and technical resources demonstrate several important concepts:
+
+- Business Intelligence supports data-driven decision-making.
+- Retail analytics helps evaluate sales and customer performance.
+- Interactive dashboards improve the presentation and exploration of business data.
+- Data preparation and modeling are important foundations for reliable analysis.
+- KPIs provide structured measurements of business performance.
+
+The Superstore Sales Analysis project applies these concepts to retail sales data through an interactive Power BI dashboard covering sales, products, customers, geographical performance, and shipping duration.
+
+### 5. Research Gap and Project Contribution
+
+The reviewed studies address different aspects of retail analytics, including customer segmentation, predictive analysis, supply chain optimization, and dashboard development.
+
+Our project focuses on descriptive analysis of the Superstore dataset, bringing together multiple business perspectives within one interactive Power BI reporting solution.
+
+Its contribution is the integration of sales, product, customer, geographical, and shipping analysis into a unified dashboard experience.
+
+### 6. Conclusion
+
+The reviewed literature establishes the importance of Business Intelligence, retail analytics, data preparation, and visualization in supporting business decisions.
+
+These concepts provide the theoretical and technical foundation for the Superstore Sales Analysis project and support the use of Power BI as the main platform for developing interactive analytical dashboards.
+
+### 7. References
+
+1. Chen, H., Chiang, R. H. L., & Storey, V. C. (2012). Business Intelligence and Analytics: From Big Data to Big Impact. MIS Quarterly, 36(4). https://doi.org/10.2307/41703503
+
+2. Ruansyah, M. A., et al. (2024). Designing an Analytics Dashboard for Knowledge Extraction in the Retail Industry Using Descriptive and Predictive Analytics. Journal of Information Systems and Informatics. https://jurnal.untirta.ac.id/index.php/jiss/article/view/27900
+
+3. From Data to Decisions: Optimizing Supply Chain Management with Machine Learning-Infused Dashboards. (2024). Procedia Computer Science, 237, 955–964. https://doi.org/10.1016/j.procs.2024.05.184
+
+4. Quoc, H. D. (2025). Applying Power BI for Improved Retail Business Analytics and Decision-Making. Applied Computer Science, 21(2), 154–163. https://doi.org/10.35784/acs_7130
+
+5. Microsoft Learn. Power BI Data Transformation, Shaping, and Modeling Documentation. https://learn.microsoft.com/en-us/power-bi/transform-model/
