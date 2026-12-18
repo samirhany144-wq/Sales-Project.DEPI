@@ -1,0 +1,114 @@
+# Requirements Gathering
+## Superstore Sales Analysis
+
+### 1. Introduction
+
+This document defines the business, functional, and non-functional requirements of the Superstore Sales Analysis project.
+
+The purpose is to identify the main analytical needs of stakeholders and translate them into requirements for the Power BI dashboard.
+
+### 2. Business Requirements
+
+The project aims to provide a Business Intelligence solution that enables users to:
+
+- Monitor overall sales performance.
+- Evaluate product and category performance.
+- Understand customer purchasing behavior.
+- Compare sales across geographical locations.
+- Monitor order and shipping performance.
+- Identify trends and changes in business performance.
+- Explore data through interactive visualizations.
+
+### 3. Functional Requirements
+
+The Power BI dashboard should support the following functions:
+
+| ID | Requirement | Description |
+|---|---|---|
+| FR-01 | Sales Monitoring | Display total revenue, orders, and quantity sold. |
+| FR-02 | KPI Calculation | Calculate and display key business performance indicators. |
+| FR-03 | Product Analysis | Analyze sales by product, category, and sub-category. |
+| FR-04 | Customer Analysis | Analyze customer segments and purchasing performance. |
+| FR-05 | Geographical Analysis | Display sales by region, state, and city. |
+| FR-06 | Time-Based Analysis | Analyze sales trends across different time periods. |
+| FR-07 | Shipping Analysis | Evaluate shipping duration. |
+| FR-08 | Interactive Filtering | Allow users to filter report data using available slicers. |
+| FR-09 | Detailed Analysis | Provide drill-through functionality to explore detailed information. |
+| FR-10 | Dashboard Navigation | Allow users to navigate between report pages. |
+
+### 4. Non-Functional Requirements
+
+| ID | Requirement | Description |
+|---|---|---|
+| NFR-01 | Usability | The dashboard should be easy to understand and navigate. |
+| NFR-02 | Accuracy | KPIs and calculations should accurately represent the underlying data. |
+| NFR-03 | Performance | Report pages and visualizations should respond efficiently to user interactions. |
+| NFR-04 | Consistency | Visual elements, labels, and formatting should remain consistent. |
+| NFR-05 | Maintainability | The data model and DAX measures should be organized for easier updates. |
+| NFR-06 | Reliability | The dashboard should provide consistent results when applying filters. |
+| NFR-07 | Readability | Charts, tables, and KPI cards should present information clearly. |
+
+### 5. Stakeholder Requirements
+
+The main stakeholders and their analytical needs include:
+
+**Business Managers**
+- Monitor overall business performance.
+- Compare sales results.
+- Identify important performance trends.
+
+**Sales Managers**
+- Evaluate product and category performance.
+- Monitor sales across different regions.
+- Analyze customer segments.
+
+**Business Analysts**
+- Explore detailed data.
+- Compare performance across time periods.
+- Investigate trends using interactive filtering and drill-through.
+
+### 6. Data Requirements
+
+The project uses the original Superstore dataset.
+
+The data fields required for analysis include:
+
+- Order ID
+- Order Date
+- Ship Date
+- Customer ID
+- Customer Name
+- Segment
+- Product ID
+- Category
+- Sub-Category
+- Product Name
+- Sales
+- Quantity
+- Discount
+- Profit
+- Region
+- State
+- City
+- Ship Mode
+
+### 7. User Interaction Requirements
+
+The dashboard provides interactive capabilities, including:
+
+- Filtering data using slicers.
+- Exploring sales trends by year and month.
+- Navigating between analytical pages.
+- Viewing detailed information through drill-through.
+- Comparing performance across business dimensions.
+
+### 8. Project Constraints
+
+- The analysis is based on the available Superstore dataset.
+- The solution is implemented using Microsoft Power BI Desktop.
+- Analytical results depend on the quality and structure of the source data.
+- The project focuses on descriptive and diagnostic sales analysis.
+
+### 9. Conclusion
+
+The requirements defined in this document establish the foundation for the Superstore Sales Analysis dashboard. They ensure that the solution addresses the analytical needs of stakeholders through accurate KPIs, interactive visualizations, and structured reporting.
